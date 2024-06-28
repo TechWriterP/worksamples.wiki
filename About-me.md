@@ -66,3 +66,4 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * Developed many process automation with VBA and RPA (Microsoft Power Automate)
 * Basic knowledge in front-end and back-end web development, robotic process automation (UiPath, MS Power Automate), and data science
 * Holding a valid USA B1 visa
+***
