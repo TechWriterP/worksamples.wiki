@@ -67,3 +67,8 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * Basic knowledge in front-end and back-end web development, robotic process automation (UiPath, MS Power Automate), and data science
 * Holding a valid USA B1 visa
 ***
+# Languages, Personal Interests, and Hobbies
+* Proficient in English, Kannada, and Hindi
+* Interested to learn new technologies
+* Love to read novels
+* Passionate about Life and Personality Management 
