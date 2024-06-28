@@ -43,3 +43,26 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * Data analysis, decision-making, interpersonal and team skills
 * Other processes and methodologies: Six Sigma, 5S methodology
 ***
+# Experience Summary
+* Technical expertise in software and hardware product documentation, including static site generators (Hugo), DDLC, SDLC, DITA, CMS, CCMS, single-sourcing technical authoring and illustration tools
+* Expertise in many software and hardware product documentation, including FinTech, Cloud-native products (Iaas, Paas, and Saas), Medical, Aerospace, Optics, Heavy Engineering, Industrial and Consumer Products
+* Expertise in documentation architecture and development, such as:
+ * Product documentation: User Guides, Admin Guides, Installation Guides, Standard operating procedures (SOP), How-to Guides, and Quick Reference Guides
+ * Developer documentation: REST API documentation, Developer Guides, Admin Guides, Runbooks, and Quickbooks 
+ * Service documentation: Service manuals, Wiring diagram manuals, and Parts manuals
+* Aware of multiple style guides, such as Microsoft Manual of Style, Google Developer Documentation Style Guide, and Chicago Manual of Style
+* Worked in the SCRUM (Agile) environment as a part of the development team, including client locations with delivery responsibility
+* Excellent written and oral communication skills and expertise in Management Information Systems (MIS), which includes creating templates, dashboards, and automated reports in MS Excel and Power BI
+* Led a team of multiple skilled resources (Technical Writers, SMEs, and Automation Experts).
+* Responsible for the complete project management, client relationship building, and discovering fresh opportunities
+* Involved in all project management phases (experienced in MS Project and Jira)
+ * Analyzing RFP, preparing proposals, project charter, project management plan, budgeting, resource planning, requirement analysis documents, and statement of work (SoW)
+* Adhering and following servant leadership with good team management skills
+* Planning, execution, and on-time delivery with quality per sprints (milestones)
+* Measuring project performance with KPIs and reporting the status to all stakeholders through the quarterly, monthly, weekly meetings, and daily scrum calls as per the communication plan
+* Good at handling risk, issues, and change management
+* Responsible for obtaining final acceptance from multiple stakeholders (including the clients) and various departments of the organization and created final project report, lessons learned and documented the same in the organizational knowledge base
+* Sound knowledge of Quality Management Systems that is with respect to documentation, audits, root cause analysis
+* Developed many process automation with VBA and RPA (Microsoft Power Automate)
+* Basic knowledge in front-end and back-end web development, robotic process automation (UiPath, MS Power Automate), and data science
+* Holding a valid USA B1 visa
