@@ -26,3 +26,4 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * **Certified SCRUM Product Owner** by _Scrum Alliance_ (Certificate ID: 001114655)
 * **Microsoft Excel and VBA Trainer** (In-house certification as Internal Trainer)
 * **Six Sigma Yellow Belt** by _6SigmaStudy_ (Certificate ID: 735370)
+***
