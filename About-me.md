@@ -56,10 +56,10 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * Led a team of multiple skilled resources (Technical Writers, SMEs, and Automation Experts).
 * Responsible for the complete project management, client relationship building, and discovering fresh opportunities
 * Involved in all project management phases (experienced in MS Project and Jira)
- * Analyzing RFP, preparing proposals, project charter, project management plan, budgeting, resource planning, requirement analysis documents, and statement of work (SoW)
-* Adhering and following servant leadership with good team management skills
-* Planning, execution, and on-time delivery with quality per sprints (milestones)
-* Measuring project performance with KPIs and reporting the status to all stakeholders through the quarterly, monthly, weekly meetings, and daily scrum calls as per the communication plan
+  * Analyzing RFP, preparing proposals, project charter, project management plan, budgeting, resource planning, requirement analysis documents, and statement of work (SoW)
+  * Adhering and following servant leadership with good team management skills
+  * Planning, execution, and on-time delivery with quality per sprints (milestones)
+  * Measuring project performance with KPIs and reporting the status to all stakeholders through the quarterly, monthly, weekly meetings, and daily scrum calls as per the communication plan
 * Good at handling risk, issues, and change management
 * Responsible for obtaining final acceptance from multiple stakeholders (including the clients) and various departments of the organization and created final project report, lessons learned and documented the same in the organizational knowledge base
 * Sound knowledge of Quality Management Systems that is with respect to documentation, audits, root cause analysis
