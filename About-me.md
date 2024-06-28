@@ -23,7 +23,7 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * **Microsoft Excel and VBA Trainer** (In-house certification as Internal Trainer)
 * **Six Sigma Yellow Belt** by _6SigmaStudy_ (Certificate ID: 735370)
 ***
-#Skills
+# Skills
 ## Technical Skilss
 * Authoring Tools and Technologies: Atlassian product family (Jira, Confluence, and Bitbucket), Postman, Swagger editor, Office 365 (Word, Excel, PowerPoint, SharePoint, OneDrive), Google Workspace (Doc, Sheets, Presentation, Drive), Hugo (static site generator), Git, Adobe FrameMaker, PTC Arbortext Editor, RoboHelp, and MadCap Flare
 * Authoring Standards: DITA, Markdown, OAS, ATA100, ASD-STE100, S1000D, CMS, and multiple style guides (MSTP and client-specific style guide)
@@ -42,3 +42,4 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * Customer collaboration, team collaboration, and vendor management
 * Data analysis, decision-making, interpersonal and team skills
 * Other processes and methodologies: Six Sigma, 5S methodology
+***
