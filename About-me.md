@@ -47,9 +47,9 @@ I have built many process automation using VBA, Python, and RPA tools (UiPath, M
 * Technical expertise in software and hardware product documentation, including static site generators (Hugo), DDLC, SDLC, DITA, CMS, CCMS, single-sourcing technical authoring and illustration tools
 * Expertise in many software and hardware product documentation, including FinTech, Cloud-native products (Iaas, Paas, and Saas), Medical, Aerospace, Optics, Heavy Engineering, Industrial and Consumer Products
 * Expertise in documentation architecture and development, such as:
- * Product documentation: User Guides, Admin Guides, Installation Guides, Standard operating procedures (SOP), How-to Guides, and Quick Reference Guides
- * Developer documentation: REST API documentation, Developer Guides, Admin Guides, Runbooks, and Quickbooks 
- * Service documentation: Service manuals, Wiring diagram manuals, and Parts manuals
+  * Product documentation: User Guides, Admin Guides, Installation Guides, Standard operating procedures (SOP), How-to Guides, and Quick Reference Guides
+  * Developer documentation: REST API documentation, Developer Guides, Admin Guides, Runbooks, and Quickbooks 
+  * Service documentation: Service manuals, Wiring diagram manuals, and Parts manuals
 * Aware of multiple style guides, such as Microsoft Manual of Style, Google Developer Documentation Style Guide, and Chicago Manual of Style
 * Worked in the SCRUM (Agile) environment as a part of the development team, including client locations with delivery responsibility
 * Excellent written and oral communication skills and expertise in Management Information Systems (MIS), which includes creating templates, dashboards, and automated reports in MS Excel and Power BI
